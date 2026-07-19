@@ -1,0 +1,31 @@
+# XAMPP specific
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Database files
+*.sql
+*.sqlite
+
+# Configuration files with sensitive data (optional - remove if you want to include)
+# config/config.php
+# config/database.php
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules
+node_modules/
